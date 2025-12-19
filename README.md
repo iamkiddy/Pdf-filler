@@ -1,5 +1,25 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## PDF Form Filler
+
+This application allows you to fill out PDF forms with text overlays, checkmarks, and signatures.
+
+### Features
+
+- **Multiple PDF Sources**: Load PDFs from URL, upload from computer, or use sample PDF
+- **Interactive Form Filling**: Add text fields and checkmarks with click-to-place
+- **Signature Support**: Draw and insert signatures anywhere on the PDF
+- **Full Editing**: Drag, resize, copy/paste, and format all fields
+- **Preview & Export**: Preview and download the completed PDF
+
+### Quick Start
+
+1. Navigate to `/pdf-form` in your browser
+2. Choose how to load your PDF (URL, upload, or sample)
+3. Add fields by clicking toolbar buttons, then clicking on the PDF
+4. Draw and save a signature to enable signature insertion
+5. Preview and download your completed form
+
 ## Getting Started
 
 First, run the development server:
